@@ -1,7 +1,7 @@
 - 레포지토리에 대한 간략한 소개를 작성합니다.
 
 - 레포지토리 구조도를 작성합니다.
- 
+ ```
 AIFFEL_quest_rs
 ├── README.md
 ├── MainQuest
@@ -51,6 +51,8 @@ AIFFEL_quest_rs
     │   └── README.md
     └── DeepDive_09_GenerativeAI
         └── README.md 
+        
+```
 
 - 레포지토리의 구조는 배포된 과정별 시간표를 참고합니다.
 
